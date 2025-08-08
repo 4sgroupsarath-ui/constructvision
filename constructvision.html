@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConstructVision Solutions | International Engineering Consultancy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Custom Styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #111827; /* Gray 900 */
+        }
+        .bg-deep-blue { background-color: #0d2c54; }
+        .bg-steel-gray { background-color: #4a5568; }
+        .text-gold-accent { color: #d4af37; }
+        .border-gold-accent { border-color: #d4af37; }
+        .bg-gold-accent { background-color: #d4af37; }
+        .hero-section {
+            background-image: linear-gradient(rgba(13, 44, 84, 0.8), rgba(13, 44, 84, 0.8)), url('https://images.unsplash.com/photo-1581094369393-d92751419a4a?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .testimonial-carousel {
+            transition: transform 0.5s ease-in-out;
+        }
+        .counter-value {
+            transition: all 1s ease-out;
+        }
+        [data-lucide] {
+            width: 24px;
+            height: 24px;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Header -->
+    <header id="header" class="bg-white shadow-md fixed w-full z-50 top-0 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-deep-blue">Construct<span class="text-gold-accent">Vision</span></a>
+            <nav class="hidden lg:flex space-x-8 items-center">
+                <a href="#home" class="text-gray-700 hover:text-deep-blue font-medium">Home</a>
+                <a href="#services" class="text-gray-700 hover:text-deep-blue font-medium">Services</a>
+                <a href="#projects" class="text-gray-700 hover:text-deep-blue font-medium">Projects</a>
+                <a href="#about" class="text-gray-700 hover:text-deep-blue font-medium">About Us</a>
+                <a href="#contact" class="text-gray-700 hover:text-deep-blue font-medium">Contact</a>
+            </nav>
+            <div class="flex items-center">
+                 <a href="#contact" class="hidden sm:inline-block bg-gold-accent text-white font-bold py-2 px-6 rounded-lg hover:bg-opacity-90 transition-colors">Get Free Consultation</a>
+                 <button id="mobile-menu-button" class="lg:hidden ml-4 text-deep-blue">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+            <a href="#home" class="block py-3 px-6 text-gray-700 hover:bg-gray-100">Home</a>
+            <a href="#services" class="block py-3 px-6 text-gray-700 hover:bg-gray-100">Services</a>
+            <a href="#projects" class="block py-3 px-6 text-gray-700 hover:bg-gray-100">Projects</a>
+            <a href="#about" class="block py-3 px-6 text-gray-700 hover:bg-gray-100">About Us</a>
+            <a href="#contact" class="block py-3 px-6 text-gray-700 hover:bg-gray-100">Contact</a>
+            <a href="#contact" class="block py-3 px-6 text-gold-accent font-bold hover:bg-gray-100">Get Free Consultation</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section pt-32 pb-24 text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Transforming Vision into Reality</h1>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-gray-200">International engineering consultancy delivering precision design solutions to Middle East construction leaders.</p>
+                <div class="flex justify-center space-x-4">
+                    <a href="#contact" class="bg-gold-accent text-white font-bold py-3 px-8 rounded-lg hover:bg-opacity-90 transition-colors text-lg">Get Free Consultation</a>
+                    <a href="#projects" class="bg-transparent border-2 border-white text-white font-bold py-3 px-8 rounded-lg hover:bg-white hover:text-deep-blue transition-colors text-lg">View Our Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Overview -->
+        <section id="services" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-deep-blue">Our Core Services</h2>
+                    <p class="text-gray-600 mt-2">Bridging Vision with Precision through expert engineering solutions.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center hover:shadow-2xl transition-shadow duration-300">
+                        <div class="inline-block bg-deep-blue text-gold-accent p-4 rounded-full mb-4">
+                            <i data-lucide="drafting-compass"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-deep-blue mb-2">Technical Drawing Services</h3>
+                        <p class="text-gray-600">Precision CAD services, detailed construction drawings, as-built documentation, and shop drawings for flawless execution.</p>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center hover:shadow-2xl transition-shadow duration-300">
+                        <div class="inline-block bg-deep-blue text-gold-accent p-4 rounded-full mb-4">
+                            <i data-lucide="construction"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-deep-blue mb-2">Design Support Solutions</h3>
+                        <p class="text-gray-600">Expert structural design reviews, MEP coordination, design optimization, and code compliance checks.</p>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center hover:shadow-2xl transition-shadow duration-300">
+                        <div class="inline-block bg-deep-blue text-gold-accent p-4 rounded-full mb-4">
+                            <i data-lucide="calculator"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-deep-blue mb-2">Tendering & Estimation</h3>
+                        <p class="text-gray-600">Accurate quantity take-offs, comprehensive cost analysis, bid preparation, and value engineering to win projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Project Statistics Counter -->
+        <section id="stats" class="py-20 bg-deep-blue text-white">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <p class="text-4xl md:text-5xl font-extrabold text-gold-accent counter-value" data-target="20">0</p>
+                        <p class="text-lg font-medium text-gray-300 mt-2">Years of Experience</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-extrabold text-gold-accent counter-value" data-target="150">0</p>
+                        <p class="text-lg font-medium text-gray-300 mt-2">Projects Completed</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-extrabold text-gold-accent counter-value" data-target="8">0</p>
+                        <p class="text-lg font-medium text-gray-300 mt-2">Countries Served</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-extrabold text-gold-accent counter-value" data-target="98">0</p>
+                        <p class="text-lg font-medium text-gray-300 mt-2">% Client Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Project Showcase -->
+        <section id="projects" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-deep-blue">Featured Projects</h2>
+                    <p class="text-gray-600 mt-2">A portfolio of iconic large-scale projects we helped bring to life.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1542361323-3ab49341395d?q=80&w=1931&auto=format&fit=crop" alt="Project 1" class="w-full h-80 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-deep-blue">Riyadh Financial Hub</h3>
+                            <p class="text-gray-600 mt-2">Provided comprehensive structural design review and MEP coordination for a landmark commercial tower in Saudi Arabia.</p>
+                            <a href="#" class="text-gold-accent font-semibold mt-4 inline-block">View Case Study &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1519810411262-a9591a207278?q=80&w=2070&auto=format&fit=crop" alt="Project 2" class="w-full h-80 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-deep-blue">Dubai Marina Residences</h3>
+                            <p class="text-gray-600 mt-2">Delivered precise construction drawings and as-built documentation for a luxury residential complex in the UAE.</p>
+                            <a href="#" class="text-gold-accent font-semibold mt-4 inline-block">View Case Study &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section id="about" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1932&auto=format&fit=crop" alt="Our Team" class="rounded-lg shadow-xl">
+                    </div>
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-deep-blue">International Expertise, Local Insight</h2>
+                        <p class="text-gray-600 mt-4">ConstructVision Solutions was founded by a group of internationally experienced engineers and senior draftsmen with a shared passion for construction excellence. We've developed designs and executed many iconic large-scale projects across the globe, with a special focus on the dynamic Middle East market.</p>
+                        <div class="mt-6">
+                            <h3 class="text-xl font-bold text-deep-blue">Our Mission</h3>
+                            <p class="text-gray-600 mt-2">To deliver world-class engineering solutions that bridge innovative design with practical construction excellence.</p>
+                        </div>
+                        <div class="mt-4">
+                            <h3 class="text-xl font-bold text-deep-blue">Our Vision</h3>
+                            <p class="text-gray-600 mt-2">To be the Middle East's most trusted international engineering consultancy partner.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Client Testimonials -->
+        <section id="testimonials" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-deep-blue">What Our Clients Say</h2>
+                    <p class="text-gray-600 mt-2">Building trust one successful project at a time.</p>
+                </div>
+                <div class="relative overflow-hidden">
+                    <div id="testimonial-container" class="flex transition-transform duration-500 ease-in-out">
+                        <!-- Testimonial 1 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-gray-50 p-8 rounded-lg shadow-lg max-w-3xl mx-auto">
+                                <p class="text-gray-700 text-lg italic">"ConstructVision's attention to detail and rapid turnaround on complex shop drawings were instrumental to our project's success. Their international experience is evident in their quality of work."</p>
+                                <div class="mt-4 text-right">
+                                    <p class="font-bold text-deep-blue">Ahmed Al-Fahim</p>
+                                    <p class="text-sm text-gray-500">Project Director, KSA Mega Projects</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 2 -->
+                        <div class="w-full flex-shrink-0">
+                           <div class="bg-gray-50 p-8 rounded-lg shadow-lg max-w-3xl mx-auto">
+                                <p class="text-gray-700 text-lg italic">"Their design support team identified critical optimizations that saved us millions in construction costs. They are a true partner, not just a consultant."</p>
+                                <div class="mt-4 text-right">
+                                    <p class="font-bold text-deep-blue">Fatima Al-Mansoori</p>
+                                    <p class="text-sm text-gray-500">CEO, Emirates Construction Group</p>
+                                </div>
+                            </div>
+                        </div>
+                         <!-- Testimonial 3 -->
+                        <div class="w-full flex-shrink-0">
+                           <div class="bg-gray-50 p-8 rounded-lg shadow-lg max-w-3xl mx-auto">
+                                <p class="text-gray-700 text-lg italic">"The accuracy of their tendering estimation gave us the competitive edge we needed to secure a major infrastructure contract. We highly recommend their services."</p>
+                                <div class="mt-4 text-right">
+                                    <p class="font-bold text-deep-blue">Yousef Al-Kuwari</p>
+                                    <p class="text-sm text-gray-500">Head of Tendering, Qatar Builders</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute inset-y-0 left-0 flex items-center">
+                        <button id="prev-testimonial" class="bg-white p-2 rounded-full shadow-md hover:bg-gray-100">
+                            <i data-lucide="chevron-left" class="text-deep-blue"></i>
+                        </button>
+                    </div>
+                    <div class="absolute inset-y-0 right-0 flex items-center">
+                        <button id="next-testimonial" class="bg-white p-2 rounded-full shadow-md hover:bg-gray-100">
+                            <i data-lucide="chevron-right" class="text-deep-blue"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Consultation -->
+        <section id="contact" class="py-20 bg-deep-blue text-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Get a Free Consultation</h2>
+                    <p class="text-gray-300 mt-2 max-w-2xl mx-auto">Ready to discuss your next project? Contact our expert team today for a no-obligation consultation and quote.</p>
+                </div>
+                <div class="max-w-4xl mx-auto bg-white text-gray-800 rounded-lg shadow-2xl p-8 md:p-12">
+                    <form>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <input type="text" placeholder="Your Name" class="w-full p-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-accent">
+                            <input type="email" placeholder="Your Email" class="w-full p-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-accent">
+                            <input type="tel" placeholder="Your Phone Number" class="w-full p-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-accent">
+                            <select class="w-full p-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-accent">
+                                <option>Select Service of Interest</option>
+                                <option>Technical Drawing Services</option>
+                                <option>Design Support Solutions</option>
+                                <option>Tendering & Estimation</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <textarea placeholder="Tell us about your project..." rows="5" class="w-full p-3 mt-6 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-accent"></textarea>
+                        <div class="text-center mt-6">
+                            <button type="submit" class="bg-gold-accent text-white font-bold py-3 px-12 rounded-lg hover:bg-opacity-90 transition-colors text-lg">Request Project Quote</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold">Construct<span class="text-gold-accent">Vision</span></h3>
+                    <p class="text-gray-400 mt-2">Bridging Vision with Precision</p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="linkedin"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="facebook"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                    <ul>
+                        <li class="mb-2"><a href="#about" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li class="mb-2"><a href="#services" class="text-gray-400 hover:text-white">Services</a></li>
+                        <li class="mb-2"><a href="#projects" class="text-gray-400 hover:text-white">Portfolio</a></li>
+                        <li class="mb-2"><a href="#contact" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Contact Info</h4>
+                    <ul class="text-gray-400">
+                        <li class="mb-2 flex items-start"><i data-lucide="map-pin" class="mr-2 mt-1 flex-shrink-0"></i><span>Dubai, UAE | Riyadh, KSA</span></li>
+                        <li class="mb-2 flex items-center"><i data-lucide="mail" class="mr-2"></i><span>contact@constructvision.com</span></li>
+                        <li class="mb-2 flex items-center"><i data-lucide="phone" class="mr-2"></i><span>+971 4 123 4567</span></li>
+                    </ul>
+                </div>
+                 <div>
+                    <h4 class="font-bold text-lg mb-4">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">Get industry insights and company news.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your Email" class="w-full p-2 rounded-l-md bg-gray-700 border border-gray-600 focus:outline-none">
+                        <button class="bg-gold-accent text-white p-2 rounded-r-md hover:bg-opacity-90"><i data-lucide="send"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-500">
+                <p>&copy; <span id="year"></span> ConstructVision Solutions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+                 // Close mobile menu on link click
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Statistics Counter Animation
+        const counters = document.querySelectorAll('.counter-value');
+        const statsSection = document.getElementById('stats');
+        let animated = false;
+
+        const runCounter = () => {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                let count = 0;
+                const updateCount = () => {
+                    const increment = target / 100; // Speed of counting
+                    if (count < target) {
+                        count += increment;
+                        counter.innerText = Math.ceil(count);
+                        setTimeout(updateCount, 15);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            });
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting && !animated) {
+                runCounter();
+                animated = true;
+            }
+        }, { threshold: 0.5 });
+
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+
+        // Testimonial Carousel
+        const testimonialContainer = document.getElementById('testimonial-container');
+        const prevButton = document.getElementById('prev-testimonial');
+        const nextButton = document.getElementById('next-testimonial');
+        const testimonials = testimonialContainer.children;
+        let currentIndex = 0;
+        const totalTestimonials = testimonials.length;
+
+        function updateCarousel() {
+            testimonialContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }
+
+        nextButton.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % totalTestimonials;
+            updateCarousel();
+        });
+
+        prevButton.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + totalTestimonials) % totalTestimonials;
+            updateCarousel();
+        });
+        
+        // Auto-play carousel
+        setInterval(() => {
+            nextButton.click();
+        }, 5000);
+
+    </script>
+</body>
+</html>
